@@ -1,0 +1,253 @@
+body{
+    margin: 0;
+    padding: 0;
+     font-family: 'Segoe UI', Arial, sans-serif;
+    background-image: url(img/ps5-god-of-war-ragnarok-background-9-reinos.webp);
+}
+.hello {
+    text-align: center;
+    margin-top: 0;
+    color: white;    
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    background-color:black;
+    padding: 1px;
+}
+.notchbar .container .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    background-color: #ffffff;
+}
+.notchbar .container .navbar .nav-links {
+    display: flex;
+    gap: 30px;
+}
+.notchbar .container .navbar .nav-links a {
+    text-decoration: none;
+    color: #000000;
+    font-weight: bold;
+    text-decoration: none;
+    transition: color 0.3s ease;
+    scale: 4;
+}
+.notchbar .container .navbar .nav-links a:hover {
+    color: #ff0000;
+    scale: 1.2;
+}
+.notchbar .container .navbar .login-sign-up {
+    display: flex;
+    gap: 25px;
+    padding: 20px;
+    margin: 10px;
+}
+.notchbar .container .navbar .login-sign-up a {
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+.notchbar .container .navbar .login-sign-up .login{
+    background-color: #ff0000;
+    padding: 10px 20px;
+    border-radius: 10px;
+}
+.notchbar .container .navbar .login-sign-up .login:hover {
+    background-color: #000000;
+    color: #ffffff;
+    scale: 1.2;
+}
+.notchbar .container .navbar .login-sign-up .sign-up {
+    background-color: #000000;
+    padding: 10px 20px;
+    border-radius: 10px;
+}
+.notchbar .container .navbar .login-sign-up .sign-up:hover {
+    background-color: #ff0000;
+    color: #ffffff;
+    scale: 1.2;
+}
+/* content style */
+/* AliExpress-inspired product page style */
+
+.product-page {
+    display: flex;
+    max-width: 1100px;
+    margin: 40px auto;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+    padding: 32px;
+    gap: 40px;
+}
+
+.product-gallery {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.main-image {
+    width: 340px;
+    height: 340px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+    margin-bottom: 18px;
+    background: #fafafa;
+}
+
+.thumbnail-row {
+    display: flex;
+    gap: 12px;
+}
+
+.thumbnail {
+    width: 70px;
+    height: 70px;
+    object-fit: cover;
+    border-radius: 6px;
+    border: 2px solid #eee;
+    cursor: pointer;
+    transition: border-color 0.2s;
+}
+
+.thumbnail:hover {
+    border-color: #ff4747;
+}
+
+.product-details {
+    flex: 2;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.product-details h1 {
+    font-size: 2rem;
+    color: #222;
+    margin-bottom: 8px;
+}
+
+.product-rating {
+    font-size: 1.1rem;
+    color: #ff4747;
+    margin-bottom: 8px;
+}
+
+.product-price {
+    font-size: 2rem;
+    color: #ff4747;
+    font-weight: bold;
+}
+
+.old-price {
+    font-size: 1.1rem;
+    color: #888;
+    text-decoration: line-through;
+    margin-left: 10px;
+}
+
+.product-desc {
+    color: #444;
+    font-size: 1.1rem;
+    margin-bottom: 8px;
+}
+
+.product-features {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 10px 0;
+}
+
+.product-features li {
+    background: #f7f7f7;
+    margin-bottom: 6px;
+    padding: 7px 12px;
+    border-radius: 5px;
+    color: #333;
+    font-size: 1rem;
+}
+
+.product-actions {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 10px;
+}
+
+.product-actions label {
+    font-size: 1rem;
+    color: #333;
+    margin-right: 6px;
+}
+
+.product-actions input[type="number"] {
+    width: 60px;
+    padding: 6px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1rem;
+    margin-right: 10px;
+}
+
+.buy-now, .add-cart {
+    background: #ff4747;
+    color: #fff;
+    border: none;
+    padding: 12px 28px;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.add-cart {
+    background: #222;
+    margin-left: 8px;
+}
+
+.buy-now:hover {
+    background: #e63c3c;
+}
+
+.add-cart:hover {
+    background: #444;
+}
+
+.shipping-info {
+    background: #f7f7f7;
+    padding: 10px 14px;
+    border-radius: 6px;
+    color: #333;
+    font-size: 1rem;
+    margin-bottom: 8px;
+}
+
+.seller-info {
+    background: #f7f7f7;
+    padding: 10px 14px;
+    border-radius: 6px;
+    color: #333;
+    font-size: 1rem;
+}
+
+.seller-info a {
+    color: #ff4747;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+@media (max-width: 900px) {
+    .product-page {
+        flex-direction: column;
+        padding: 16px;
+        gap: 24px;
+    }
+    .main-image {
+        width: 100%;
+        height: auto;
+    }
+}
